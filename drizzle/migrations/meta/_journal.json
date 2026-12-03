@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796150171566,
+      "tag": "0000_create_entries",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796150198434,
+      "tag": "0001_revoke_anon_entries",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796323145521,
+      "tag": "0002_entry_receipts",
+      "breakpoints": true
+    }
+  ]
+}
